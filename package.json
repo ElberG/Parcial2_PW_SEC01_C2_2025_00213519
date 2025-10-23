@@ -1,0 +1,25 @@
+{
+  "name": "parcial2_pw_sec01_c2_2025_00213519",
+  "version": "1.0.0",
+  "description": "Backend examen II /cuentas - Node & Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ElberG/Parcial2_PW_SEC01_C2_2025_00213519.git"
+  },
+  "keywords": [],
+  "author": "Elber Reyes <00213519@uca.edu.sv>",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ElberG/Parcial2_PW_SEC01_C2_2025_00213519/issues"
+  },
+  "homepage": "https://github.com/ElberG/Parcial2_PW_SEC01_C2_2025_00213519#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
